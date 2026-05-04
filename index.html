@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary Meta Tags -->
+    <title>Luffi Januar Isya - UI Designer</title>
+    <meta
+      name="title"
+      content="Luffi Januar Isya - Frontend Developer & UI Designer"
+    />
+    <meta
+      name="description"
+      content="Portfolio website Luffi Januar Isya - Frontend Developer & UI Designer yang berpengalaman dalam membangun aplikasi web modern dengan React, TypeScript, dan teknologi terkini."
+    />
+    <meta
+      name="keywords"
+      content="Luffi Januar Isya, Frontend Developer, UI Designer, Web Developer, React Developer, Portfolio"
+    />
+    <meta name="author" content="Luffi Januar Isya" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://luffijanuar.com/" />
+    <meta
+      property="og:title"
+      content="Luffi Januar Isya - Frontend Developer & UI Designer"
+    />
+    <meta
+      property="og:description"
+      content="Portfolio website Luffi Januar Isya - Frontend Developer & UI Designer yang berpengalaman dalam membangun aplikasi web modern."
+    />
+    <meta property="og:image" content="/og-image.jpg" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://luffianmar.com/" />
+    <meta
+      property="twitter:title"
+      content="Luffi Januar Isya - Frontend Developer & UI Designer"
+    />
+    <meta
+      property="twitter:description"
+      content="Portfolio website Luffi Januar Isya - Frontend Developer & UI Designer yang berpengalaman dalam membangun aplikasi web modern."
+    />
+    <meta property="twitter:image" content="/og-image.jpg" />
+
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#ff6b6b" />
+
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Google Fonts (Optional - untuk font yang lebih menarik) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Favicon Variants -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Structured Data / JSON-LD -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Luffi Januar Isya",
+        "jobTitle": "Frontend Developer & UI Designer",
+        "url": "https://luffijanuar.com",
+        "sameAs": [
+          "https://github.com/luffijanuar",
+          "https://linkedin.com/in/luffijanuar"
+        ],
+        "description": "Frontend Developer & UI Designer yang berpengalaman dalam membangun aplikasi web modern",
+        "knowsAbout": [
+          "React",
+          "TypeScript",
+          "JavaScript",
+          "UI/UX Design",
+          "Frontend Development"
+        ]
+      }
+    </script>
+
+    <style>
+      /* Loading Screen */
+      #loading-screen {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: #ff6b6b;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        z-index: 9999;
+        transition:
+          opacity 0.5s ease-out,
+          transform 0.5s ease-out;
+      }
+
+      #loading-screen.hide {
+        opacity: 0;
+        transform: scale(1.1);
+        pointer-events: none;
+      }
+
+      .loading-container {
+        text-align: center;
+      }
+
+      .sonic-loader {
+        width: 120px;
+        height: 120px;
+        margin: 0 auto 30px;
+        background: white;
+        border: 2px solid #000;
+        border-radius: 20px;
+        padding: 15px;
+        box-shadow: 8px 8px 0 #000;
+        animation: bounce 0.6s ease-in-out infinite alternate;
+      }
+
+      .sonic-loader img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        image-rendering: pixelated; /* Untuk maintain pixel art quality */
+      }
+
+      @keyframes bounce {
+        0% {
+          transform: translateY(0) rotate(-2deg);
+        }
+        100% {
+          transform: translateY(-20px) rotate(2deg);
+        }
+      }
+
+      .loading-track {
+        width: 300px;
+        height: 8px;
+        background: rgba(0, 0, 0, 0.3);
+        border: 2px solid #000;
+        border-radius: 10px;
+        margin: 20px auto;
+        overflow: hidden;
+        position: relative;
+      }
+
+      .loading-track::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 50%;
+        height: 100%;
+        background: linear-gradient(90deg, #ffd93d 0%, #ff6b6b 100%);
+        animation: trackProgress 1.5s ease-in-out infinite;
+      }
+
+      @keyframes trackProgress {
+        0%,
+        100% {
+          left: -100%;
+        }
+        50% {
+          left: 100%;
+        }
+      }
+
+      .loading-text {
+        color: white;
+        font-family: "Poppins", sans-serif;
+        font-size: 24px;
+        font-weight: 800;
+        text-shadow: 4px 4px 0 #000;
+        margin-top: 20px;
+        animation: pulse 1s ease-in-out infinite;
+      }
+
+      @keyframes pulse {
+        0%,
+        100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0.7;
+        }
+      }
+
+      .loading-subtext {
+        color: rgba(255, 255, 255, 0.9);
+        font-family: "Poppins", sans-serif;
+        font-size: 14px;
+        font-weight: 600;
+        margin-top: 10px;
+        text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.3);
+      }
+
+      /* Speed lines effect */
+      .speed-lines {
+        position: absolute;
+        top: 50%;
+        left: 0;
+        width: 100%;
+        height: 2px;
+        transform: translateY(-50%);
+        pointer-events: none;
+      }
+
+      .speed-line {
+        position: absolute;
+        height: 2px;
+        background: rgba(255, 255, 255, 0.5);
+        animation: speedLine 0.8s linear infinite;
+      }
+
+      .speed-line:nth-child(1) {
+        top: -30px;
+        width: 60px;
+        animation-delay: 0s;
+      }
+
+      .speed-line:nth-child(2) {
+        top: -15px;
+        width: 80px;
+        animation-delay: 0.2s;
+      }
+
+      .speed-line:nth-child(3) {
+        top: 0px;
+        width: 100px;
+        animation-delay: 0.1s;
+      }
+
+      .speed-line:nth-child(4) {
+        top: 15px;
+        width: 70px;
+        animation-delay: 0.3s;
+      }
+
+      .speed-line:nth-child(5) {
+        top: 30px;
+        width: 90px;
+        animation-delay: 0.15s;
+      }
+
+      @keyframes speedLine {
+        0% {
+          left: -100px;
+          opacity: 0;
+        }
+        50% {
+          opacity: 1;
+        }
+        100% {
+          left: 100%;
+          opacity: 0;
+        }
+      }
+
+      /* Prevent Flash of Unstyled Content */
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        overflow-x: hidden;
+      }
+
+      #root {
+        min-height: 100vh;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+      <!-- Speed lines effect -->
+      <div class="speed-lines">
+        <div class="speed-line"></div>
+        <div class="speed-line"></div>
+        <div class="speed-line"></div>
+        <div class="speed-line"></div>
+        <div class="speed-line"></div>
+      </div>
+
+      <div class="loading-container">
+        <!-- Sonic Loader -->
+        <div class="sonic-loader">
+          <img
+            src="/sonic-running.gif"
+            alt="Loading..."
+            onerror="
+              this.src =
+                'data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏃</text></svg>'
+            "
+          />
+        </div>
+
+        <!-- Loading Track -->
+        <div class="loading-track"></div>
+
+        <!-- Loading Text -->
+        <div class="loading-text">Loading...</div>
+        <div class="loading-subtext">Gotta go fast! ⚡</div>
+      </div>
+    </div>
+
+    <!-- Main App -->
+    <div id="root"></div>
+
+    <!-- Scripts -->
+    <script type="module" src="/src/main.jsx"></script>
+
+    <!-- Remove Loading Screen when page is loaded -->
+    <script>
+      window.addEventListener("load", function () {
+        const loadingScreen = document.getElementById("loading-screen");
+
+        // Minimum loading time untuk experience yang lebih baik
+        setTimeout(() => {
+          loadingScreen.classList.add("hide");
+          setTimeout(() => {
+            loadingScreen.style.display = "none";
+          }, 500);
+        }, 1000); // 1 detik minimum
+      });
+    </script>
+
+    <!-- Noscript fallback -->
+    <noscript>
+      <div style="padding: 40px; text-align: center; font-family: sans-serif">
+        <h1>JavaScript Required</h1>
+        <p>
+          Mohon aktifkan JavaScript di browser Anda untuk melihat website ini.
+        </p>
+      </div>
+    </noscript>
+  </body>
+</html>
