@@ -12,7 +12,7 @@ const App = () => {
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 50);
-      
+
       const sections = ['about', 'skill', 'project', 'contact'];
       for (const section of sections) {
         const element = document.getElementById(section);
@@ -65,8 +65,8 @@ const App = () => {
       level: 88
     },
     {
-      title: '3D Modeling',
-      description: 'Spesialisasi dalam 3D modeling, texturing, dan rendering untuk visualisasi produk dan animasi.',
+      title: '3D',
+      description: 'Spesialisasi dalam 3D, texturing, dan rendering untuk visualisasi produk dan animasi.',
       icon: <Box className="icon" />,
       level: 98
     },
@@ -83,6 +83,12 @@ const App = () => {
       level: 87
     },
     {
+      title: 'Filmora',
+      description: 'Video editing profesional dengan color grading dan audio mixing untuk konten berkualitas tinggi.',
+      icon: <Camera className="icon" />,
+      level: 87
+    },
+    {
       title: 'Photography',
       description: 'Fotografi produk, portrait, dan landscape dengan pemahaman mendalam tentang komposisi dan lighting.',
       icon: <Camera className="icon" />,
@@ -91,11 +97,7 @@ const App = () => {
   ];
 
   const projects = [
-    { name: '3D Product Visualization', progress: 95, category: '3D Modeling', status: 'Completed' },
-    { name: 'Brand Identity Design', progress: 80, category: 'Graphic Design', status: 'In Progress' },
-    { name: 'Motion Graphics Reel', progress: 70, category: 'After Effects', status: 'Active' },
-    { name: 'Photography Portfolio', progress: 60, category: 'Photography', status: 'Ongoing' },
-    { name: 'UI/UX Mobile App', progress: 45, category: 'UI/UX Design', status: 'Concept' },
+    { name: 'Working On 3D', progress: 95, category: '3D Modeling', status: 'Completed' },
   ];
 
   const getGreeting = () => {
@@ -122,7 +124,7 @@ const App = () => {
   return (
     <div className="app">
       {/* Navbar */}
-      <motion.nav 
+      <motion.nav
         initial={{ y: -100 }}
         animate={{ y: 0 }}
         transition={{ duration: 0.5 }}
@@ -130,8 +132,8 @@ const App = () => {
       >
         <div className="container">
           <div className="nav-content">
-            <div className="logo">LIJ</div>
-            
+            <div className="logo">L.I.J</div>
+
             {/* Desktop Navigation */}
             <div className="nav-links desktop-nav">
               {navLinks.map((link) => (
@@ -193,15 +195,15 @@ const App = () => {
             <motion.div variants={itemVariants} className="greeting-badge">
               <span>{getGreeting()} | Saya</span>
             </motion.div>
-            
+
             <motion.h1 variants={itemVariants} className="hero-title">
               Luffi Isya Januar
             </motion.h1>
-            
+
             {/* <motion.div variants={itemVariants} className="hero-class">
               <span className="class-badge">DKV XI-2</span>
             </motion.div> */}
-            
+
             <motion.p variants={itemVariants} className="hero-subtitle">
               3D Artist • UI/UX Designer • Creative Multimedia Specialist
             </motion.p>
@@ -238,22 +240,22 @@ const App = () => {
                 <div className="about-image">
                   <div className="image-wrapper">
                     <div className="placeholder-image">
-                      <img src="/assets/siapaitu.png" alt="Luffi Isya Januar" style={{width: '100%', height: '100%', objectFit: 'cover', borderRadius: '0.7rem'}} />
+                      <img src="/assets/siapaitu.png" alt="Luffi Isya Januar" style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: '0.7rem' }} />
                     </div>
                   </div>
                   <motion.div className="status-badge">
                     Available for Projects
                   </motion.div>
                 </div>
-                
+
                 <div className="about-text">
                   <h3 className="about-job-title">3D Artist & Creative Designer</h3>
                   <p className="text-content">
-                    Halo! Saya Luffi Isya Januar, siswa Desain Komunikasi Visual kelas XI-2 yang passionate dalam dunia kreativitas digital. 
+                    Halo! Saya Luffi Isya Januar, siswa Desain Komunikasi Visual kelas XI-2 yang passionate dalam dunia kreativitas digital.
                     Dengan spesialisasi utama di <strong>3D Modeling</strong>, saya menciptakan visualisasi yang memukau dan realistis.
                   </p>
                   <p className="text-content">
-                    Selain 3D, saya juga menguasai berbagai tools multimedia seperti Adobe Creative Suite (Photoshop, Illustrator, After Effects, Premiere Pro), 
+                    Selain 3D, saya juga menguasai berbagai tools multimedia seperti Adobe Creative Suite (Photoshop, Illustrator, After Effects, Premiere Pro),
                     UI/UX Design, dan Photography. Saya percaya bahwa setiap karya harus memiliki cerita dan purpose yang kuat.
                   </p>
                   <div className="tech-tags">
@@ -301,7 +303,7 @@ const App = () => {
                           <span className="skill-percentage">{skill.level}%</span>
                         </div>
                         <p className="skill-description">{skill.description}</p>
-                        
+
                         {/* Skill Level Bar */}
                         <div className="skill-level-bar">
                           <motion.div
@@ -350,7 +352,7 @@ const App = () => {
                       <span className="project-progress-text">{project.progress}%</span>
                     </div>
                   </div>
-                  
+
                   {/* Progress Bar with Sonic */}
                   <div className="progress-wrapper">
                     <div className="progress-bar">
@@ -371,6 +373,11 @@ const App = () => {
                 </motion.div>
               ))}
             </div>
+          </motion.div>
+          <motion.div variants={itemVariants} className="section-header" style={{marginTop: '2rem'}}>
+            <h5 className="section-title">
+              Mau Lihat Karya Saya? Cek di Youtube Saya
+            </h5>
           </motion.div>
         </div>
       </section>
@@ -395,40 +402,40 @@ const App = () => {
                 <div className="contact-info">
                   <h3 className="contact-title">Mari Berkolaborasi!</h3>
                   <p className="text-content">
-                    Punya project kreatif atau butuh bantuan dalam desain? 
+                    Punya project kreatif atau butuh bantuan dalam desain?
                     Jangan ragu untuk menghubungi saya! Saya selalu terbuka untuk kolaborasi dan project baru yang menarik.
                   </p>
-                  
+
                   <div className="contact-methods">
-                    <a href="mailto:luffijanuarisya@gmail.com" className="contact-method">
+                    <a href="mailto:luffiisya3001@gmail.com" className="contact-method">
                       <div className="contact-method-icon">
                         <Mail className="icon" />
                       </div>
                       <div>
                         <div className="contact-method-label">Email</div>
-                        <div className="contact-method-value">luffijanuarisya@gmail.com</div>
+                        <div className="contact-method-value">luffiisya3001@gmail.com</div>
                       </div>
                     </a>
-                    
+
                     <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" className="contact-method">
                       <div className="contact-method-icon">
                         <Phone className="icon" />
                       </div>
                       <div>
                         <div className="contact-method-label">WhatsApp</div>
-                        <div className="contact-method-value">+62 812 3456 7890</div>
+                        <div className="contact-method-value">(Tidak tersedia)</div>
                       </div>
                     </a>
                   </div>
                 </div>
-                
+
                 <div className="social-media">
                   <h4 className="social-title">Follow My Journey</h4>
                   <div className="social-grid">
                     <a href="https://instagram.com/luffiisya" target="_blank" rel="noopener noreferrer" className="social-link social-instagram">
                       <span>Instagram</span>
                     </a>
-                    <a href="https://youtube.com/@luffiisya" target="_blank" rel="noopener noreferrer" className="social-link social-youtube">
+                    <a href="https://youtube.com/@rufidesuu?si=YYQDDoapsyCPYu5z" target="_blank" rel="noopener noreferrer" className="social-link social-youtube">
                       <span>YouTube</span>
                     </a>
                   </div>

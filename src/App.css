@@ -185,24 +185,9 @@ body {
   color: #ffffff;
   margin-bottom: 24px;
   letter-spacing: -2px;
-}
-
-.hero-title::before {
-  content: "";
-  position: absolute;
-  inset: -10px -20px;
-  background: #070707;
-  z-index: -1;
-
-  /* bentuk gak beraturan */
-  clip-path: polygon(
-    0% 10%,
-    10% 0%,
-    90% 10%,
-    100% 80%,
-    80% 100%,
-    20% 90%
-  );
+  background-color: #000;
+  padding: 2rem;
+  border-radius: 1.5rem;
 }
 
 .hero-subtitle {
