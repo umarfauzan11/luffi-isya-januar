@@ -66,7 +66,7 @@ const App = () => {
     },
     {
       title: '3D',
-      description: 'Spesialisasi dalam 3D, texturing, dan rendering untuk visualisasi produk dan animasi.',
+      description: 'Spesialisasi dalam 3D, Sculpting , Texturing dan Animasi Singkat.',
       icon: <Box className="icon" />,
       level: 98
     },
@@ -97,7 +97,7 @@ const App = () => {
   ];
 
   const projects = [
-    { name: 'Working On 3D', progress: 95, category: '3D Modeling', status: 'Completed' },
+    { name: 'Working On 3D', progress: 95, category: '3D', status: 'Completed' },
   ];
 
   const getGreeting = () => {
@@ -252,7 +252,7 @@ const App = () => {
                   <h3 className="about-job-title">3D Artist & Creative Designer</h3>
                   <p className="text-content">
                     Halo! Saya Luffi Isya Januar, siswa Desain Komunikasi Visual kelas XI-2 yang passionate dalam dunia kreativitas digital.
-                    Dengan spesialisasi utama di <strong>3D Modeling</strong>, saya menciptakan visualisasi yang memukau dan realistis.
+                    Dengan spesialisasi utama di <strong>3D</strong>, saya menciptakan visualisasi yang memukau dan realistis.
                   </p>
                   <p className="text-content">
                     Selain 3D, saya juga menguasai berbagai tools multimedia seperti Adobe Creative Suite (Photoshop, Illustrator, After Effects, Premiere Pro),
@@ -262,7 +262,7 @@ const App = () => {
                     <span className="tag">🎨 UI/UX Design</span>
                     <span className="tag">🎭 Photoshop</span>
                     <span className="tag">✨ Illustrator</span>
-                    <span className="tag">📦 3D Modeling</span>
+                    <span className="tag">📦 3D</span>
                     <span className="tag">🎬 After Effects</span>
                     <span className="tag">🎞️ Premiere Pro</span>
                     <span className="tag">📷 Photography</span>
@@ -376,7 +376,7 @@ const App = () => {
           </motion.div>
           <motion.div variants={itemVariants} className="section-header" style={{marginTop: '2rem'}}>
             <h5 className="section-title">
-              Mau Lihat Karya Saya? Cek di Youtube Saya
+              Mau Lihat Karya Saya? Cek di Youtube Saya!
             </h5>
           </motion.div>
         </div>
@@ -432,7 +432,7 @@ const App = () => {
                 <div className="social-media">
                   <h4 className="social-title">Follow My Journey</h4>
                   <div className="social-grid">
-                    <a href="https://instagram.com/luffiisya" target="_blank" rel="noopener noreferrer" className="social-link social-instagram">
+                    <a href="https://www.instagram.com/luffi.ij/" target="_blank" rel="noopener noreferrer" className="social-link social-instagram">
                       <span>Instagram</span>
                     </a>
                     <a href="https://youtube.com/@rufidesuu?si=YYQDDoapsyCPYu5z" target="_blank" rel="noopener noreferrer" className="social-link social-youtube">
