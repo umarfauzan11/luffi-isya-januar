@@ -435,7 +435,7 @@ const App = () => {
                     <a href="https://www.instagram.com/luffi.ij/" target="_blank" rel="noopener noreferrer" className="social-link social-instagram">
                       <span>Instagram</span>
                     </a>
-                    <a href="https://youtube.com/@rufidesuu?si=YYQDDoapsyCPYu5z" target="_blank" rel="noopener noreferrer" className="social-link social-youtube">
+                    <a href="https://www.youtube.com/@PortofolioLuffi" target="_blank" rel="noopener noreferrer" className="social-link social-youtube">
                       <span>YouTube</span>
                     </a>
                   </div>
