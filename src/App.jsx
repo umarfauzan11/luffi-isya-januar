@@ -1,7 +1,11 @@
-import React, { useState, useEffect } from 'react';
-import { motion, useScroll, useTransform, AnimatePresence } from 'framer-motion';
-import { Menu, X, Mail, Phone, ExternalLink, Palette, Award, Briefcase, User, ChevronRight, Sparkles, Camera, Box } from 'lucide-react';
+import { useState, useEffect } from 'react';
+import { FaInstagram, FaYoutube } from "react-icons/fa";
+import { motion, useScroll, AnimatePresence } from 'framer-motion';
+import { Menu, X, Mail, Phone, Palette, Briefcase, User, ChevronRight, Sparkles, Camera } from 'lucide-react';
 import './App.css';
+import Scene3D from './components/Scene3D';
+import CertificateCarousel from './components/CertificateCarousel';
+import MusicPlayer from './components/MusicPlayer';
 
 const App = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -50,49 +54,49 @@ const App = () => {
       title: 'UI/UX Design',
       description: 'Merancang antarmuka yang intuitif dan pengalaman pengguna yang menarik dengan fokus pada estetika dan fungsionalitas.',
       icon: <Palette className="icon" />,
-      level: 95
+      level: 70
     },
     {
       title: 'Adobe Photoshop',
       description: 'Menguasai photo editing, manipulation, dan digital illustration untuk berbagai kebutuhan desain kreatif.',
-      icon: <Sparkles className="icon" />,
-      level: 90
+      icon: <img src="/assets/icon/Adobe_Photoshop_CC_icon.svg.png" alt="Photoshop" className="skill-img-icon" />,
+      level: 60
     },
     {
       title: 'Adobe Illustrator',
       description: 'Membuat vector art, logo design, dan ilustrasi dengan presisi dan detail yang sempurna.',
-      icon: <Palette className="icon" />,
-      level: 88
+      icon: <img src="/assets/icon/Adobe_Illustrator_CC_icon.svg.png" alt="Illustrator" className="skill-img-icon" />,
+      level: 80
     },
     {
-      title: '3D',
+      title: 'Blender',
       description: 'Spesialisasi dalam 3D, Sculpting , Texturing dan Animasi Singkat.',
-      icon: <Box className="icon" />,
-      level: 98
+      icon: <img src="/assets/icon/Blender_logo_no_text.svg.png" alt="Blender" className="skill-img-icon" />,
+      level: 95
     },
     {
       title: 'After Effects',
       description: 'Motion graphics, visual effects, dan compositing untuk video dan animasi yang dinamis.',
-      icon: <Sparkles className="icon" />,
+      icon: <img src="/assets/icon/Adobe_After_Effects_CC_icon.svg.png" alt="After Effects" className="skill-img-icon" />,
       level: 85
     },
     {
       title: 'Premiere Pro',
       description: 'Video editing profesional dengan color grading dan audio mixing untuk konten berkualitas tinggi.',
-      icon: <Camera className="icon" />,
-      level: 87
+      icon: <img src="/assets/icon/Adobe_Premiere_Pro_CC_icon.svg.png" alt="Premiere Pro" className="skill-img-icon" />,
+      level: 85
     },
     {
       title: 'Filmora',
       description: 'Video editing profesional dengan color grading dan audio mixing untuk konten berkualitas tinggi.',
-      icon: <Camera className="icon" />,
-      level: 87
+      icon: <img src="/assets/icon/1682566430filmora-icon-png.webp" alt="Filmora" className="skill-img-icon" />,
+      level: 80
     },
     {
       title: 'Photography',
       description: 'Fotografi produk, portrait, dan landscape dengan pemahaman mendalam tentang komposisi dan lighting.',
       icon: <Camera className="icon" />,
-      level: 82
+      level: 80
     },
   ];
 
@@ -123,6 +127,11 @@ const App = () => {
 
   return (
     <div className="app">
+      {/* Fixed 3D Background */}
+      <div className="scene-3d-background">
+        <Scene3D scrollYProgress={scrollYProgress} />
+      </div>
+
       {/* Navbar */}
       <motion.nav
         initial={{ y: -100 }}
@@ -132,7 +141,7 @@ const App = () => {
       >
         <div className="container">
           <div className="nav-content">
-            <div className="logo">L.I.J</div>
+            <div className="logo">Portofolio</div>
 
             {/* Desktop Navigation */}
             <div className="nav-links desktop-nav">
@@ -193,16 +202,12 @@ const App = () => {
             className="hero-content"
           >
             <motion.div variants={itemVariants} className="greeting-badge">
-              <span>{getGreeting()} | Saya</span>
+              <span>{getGreeting()}</span>
             </motion.div>
 
             <motion.h1 variants={itemVariants} className="hero-title">
               Luffi Isya Januar
             </motion.h1>
-
-            {/* <motion.div variants={itemVariants} className="hero-class">
-              <span className="class-badge">DKV XI-2</span>
-            </motion.div> */}
 
             <motion.p variants={itemVariants} className="hero-subtitle">
               3D Artist • UI/UX Designer • Creative Multimedia Specialist
@@ -231,7 +236,7 @@ const App = () => {
           >
             <motion.div variants={itemVariants} className="section-header">
               <h2 className="section-title">
-                <User className="icon" /> Tentang Saya
+                Tentang Saya
               </h2>
             </motion.div>
 
@@ -285,7 +290,7 @@ const App = () => {
           >
             <motion.div variants={itemVariants} className="section-header">
               <h2 className="section-title">
-                <Sparkles className="icon" /> Keahlian Saya
+                Keahlian Saya
               </h2>
             </motion.div>
 
@@ -335,7 +340,7 @@ const App = () => {
           >
             <motion.div variants={itemVariants} className="section-header">
               <h2 className="section-title">
-                <Briefcase className="icon" /> Portfolio Projects
+                Portfolio Projects
               </h2>
             </motion.div>
 
@@ -374,10 +379,61 @@ const App = () => {
               ))}
             </div>
           </motion.div>
-          <motion.div variants={itemVariants} className="section-header" style={{marginTop: '2rem'}}>
+          <motion.div variants={itemVariants} className="section-header" style={{ marginTop: '2rem' }}>
             <h5 className="section-title">
-              Mau Lihat Karya Saya? Cek di Youtube Saya!
+              Mau Lihat Karya Saya? Cek di Social Media Saya!
             </h5>
+            <div className="social-media-row">
+              <div className="social-icons-col">
+                <a
+                  href="https://www.instagram.com/luffi.ij/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="social-link social-instagram"
+                >
+                  <FaInstagram size={60} />
+                  <h1 style={{ marginLeft: '0.7rem' }}>Instagram</h1>
+                </a>
+                <a
+                  href="https://www.youtube.com/@PortofolioLuffi"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="social-link social-youtube"
+                >
+                  <FaYoutube size={60} />
+                  <h1 style={{ marginLeft: '0.7rem' }}>Youtube</h1>
+                </a>
+              </div>
+              <video
+                className='video-hi'
+                src="/assets/video/hi.mp4"
+                autoPlay
+                muted
+                playsInline
+                loading="lazy"
+              ></video>
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* Certificate Section */}
+      <section id="certificate" className="section">
+        <div className="container">
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-100px" }}
+            variants={containerVariants}
+          >
+            <motion.div variants={itemVariants} className="section-header">
+              <h2 className="section-title">
+                Sertifikat Saya
+              </h2>
+            </motion.div>
+            <motion.div variants={itemVariants}>
+              <CertificateCarousel />
+            </motion.div>
           </motion.div>
         </div>
       </section>
@@ -455,6 +511,9 @@ const App = () => {
           <p>© {new Date().getFullYear()} Luffi Isya Januar • DKV XI-2 • Made with 💙</p>
         </div>
       </footer>
+
+      {/* Music Player */}
+      <MusicPlayer />
     </div>
   );
 };
