@@ -386,7 +386,7 @@ const App = () => {
             <div className="social-media-row">
               <div className="social-icons-col">
                 <a
-                  href="https://www.instagram.com/luffi.ij/"
+                  href="https://www.instagram.com/vbit30/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="social-link social-instagram"
@@ -488,7 +488,7 @@ const App = () => {
                 <div className="social-media">
                   <h4 className="social-title">Follow My Journey</h4>
                   <div className="social-grid">
-                    <a href="https://www.instagram.com/luffi.ij/" target="_blank" rel="noopener noreferrer" className="social-link social-instagram">
+                    <a href="https://www.instagram.com/vbit30/" target="_blank" rel="noopener noreferrer" className="social-link social-instagram">
                       <span>Instagram</span>
                     </a>
                     <a href="https://www.youtube.com/@PortofolioLuffi" target="_blank" rel="noopener noreferrer" className="social-link social-youtube">
