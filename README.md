@@ -1,16 +1,29 @@
-# React + Vite
+# Portofolio Website — Luffi Isya Januar
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Website portofolio personal milik **Luffi Isya Januar**, mahasiswa DKV yang berfokus pada dunia visual kreatif seperti desain grafis, editing video, animasi, dan 3D modeling menggunakan Blender.
 
-Currently, two official plugins are available:
+Website ini dibuat menggunakan React + Vite dengan tampilan bergaya semi-comic modern — playful, expressive, dan tetap clean untuk menampilkan karya secara profesional. Nuansa comic diterapkan melalui elemen visual, typography, panel layout, dan efek interaktif yang dinamis tanpa terasa berlebihan.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Salah satu highlight utama dari website ini adalah penggunaan objek 3D `.glb` yang interaktif sebagai elemen visual utama. Pengunjung dapat melihat efek 3D secara real-time untuk memberikan pengalaman browsing yang lebih hidup dan immersive.
 
-## React Compiler
+## Fitur Utama
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Tampilan UI semi-comic modern
+* Integrasi objek 3D `.glb`
+* Animasi interaktif dan smooth transition
+* Showcase karya desain, editing, dan 3D
+* Responsive di berbagai device
+* Dibangun menggunakan React + Vite
 
-## Expanding the ESLint configuration
+## Tools & Teknologi
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React
+* Vite
+* Three.js / React Three Fiber
+* Blender 3D
+* GSAP / Framer Motion
+* ESLint
+
+Website ini dirancang sebagai representasi identitas kreatif dan skill visual dari Luffi Isya Januar dalam menggabungkan desain, motion, dan teknologi web modern.
+
+> © Portfolio content belongs to Luffi Isya Januar — crafted and developed by UFauzan.
