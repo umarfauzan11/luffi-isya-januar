@@ -1,11 +1,14 @@
 import { useState, useEffect } from 'react';
 import { FaInstagram, FaYoutube } from "react-icons/fa";
 import { motion, useScroll, AnimatePresence } from 'framer-motion';
-import { Menu, X, Mail, Phone, Palette, Briefcase, User, ChevronRight, Sparkles, Camera } from 'lucide-react';
+import { Menu, X, Mail, Phone, Palette, ChevronRight, Camera } from 'lucide-react';
+
 import './App.css';
 import Scene3D from './components/Scene3D';
 import CertificateCarousel from './components/CertificateCarousel';
 import MusicPlayer from './components/MusicPlayer';
+import ArtsGallery from './components/ArtsGallery';
+
 
 const App = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -329,6 +332,28 @@ const App = () => {
         </div>
       </section>
 
+      <section id="karya" className='section'>
+        <div className='container'>
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-100px" }}
+            variants={containerVariants}
+          >
+            <motion.div variants={itemVariants} className="section-header">
+              <h2 className="section-title">
+                My Arts
+              </h2>
+            </motion.div>
+
+            <motion.div variants={itemVariants} className="arts-gallery-wrap">
+              <ArtsGallery />
+            </motion.div>
+          </motion.div>
+        </div>
+      </section>
+
+
       {/* Project Section */}
       <section id="project" className="section">
         <div className="container">
@@ -340,7 +365,7 @@ const App = () => {
           >
             <motion.div variants={itemVariants} className="section-header">
               <h2 className="section-title">
-                Portfolio Projects
+                Portofolio Projects
               </h2>
             </motion.div>
 
