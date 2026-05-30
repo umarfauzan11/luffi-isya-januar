@@ -1457,7 +1457,7 @@ body {
 }
 
 .music-toggle-show {
-  bottom: 62px; /* right above the player */
+  bottom: 62px;
   right: 20px;
   border-bottom: 2px solid #000;
   border-radius: 10px;
