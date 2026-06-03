@@ -592,7 +592,7 @@ body {
 }
 
 .placeholder-image {
-  aspect-ratio: 1;
+  aspect-ratio: 4/5;
   background: linear-gradient(135deg, #ffd93d 0%, #ffb347 100%);
   border: 2px solid #000;
   border-radius: 12px;

@@ -248,7 +248,7 @@ const App = () => {
                 <div className="about-image">
                   <div className="image-wrapper">
                     <div className="placeholder-image">
-                      <img src="/assets/siapaitu.png" alt="Luffi Isya Januar" style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: '0.7rem' }} />
+                      <img src="/assets/luffiHD2.png" alt="Luffi Isya Januar" style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: '0.7rem' }} />
                     </div>
                   </div>
                   <motion.div className="status-badge">
