@@ -8,7 +8,7 @@ import Scene3D from './components/Scene3D';
 import CertificateCarousel from './components/CertificateCarousel';
 import MusicPlayer from './components/MusicPlayer';
 import ArtsGallery from './components/ArtsGallery';
-
+import Lenis from 'lenis';
 
 const App = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -51,6 +51,10 @@ const App = () => {
     }
     setMobileMenuOpen(false);
   };
+
+  const lenis = new Lenis({
+    autoRaf: true,
+  });
 
   const skills = [
     {
